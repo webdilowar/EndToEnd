@@ -1,0 +1,6 @@
+{
+  "name": "TwoStranger",
+  "description": "Instant end-to-end encrypted random stranger chat with automatic matchmaking and an editable layered SVG studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
